@@ -1,5 +1,6 @@
 Welcome to the LTAW-Practicas wiki!
 
+![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P0/portada.gif)
 
 
 
