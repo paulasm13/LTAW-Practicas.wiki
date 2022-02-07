@@ -1,3 +1,3 @@
 Welcome to the LTAW-Practicas wiki!
 
-Prueba de edición
+**Prueba de edición en negrita**
