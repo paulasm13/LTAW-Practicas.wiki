@@ -25,6 +25,7 @@
 |     **Equipo**           |         **Procesador**                                   |   **Memoria RAM** |           **Sistema**                      |  
 |--------------------------|----------------------------------------------------------|-------------------|--------------------------------------------|
 | HP ENVY 13-BA1007NS      |  Intel(R) Core(TM) i7-10510U,  CPU @ 1.80GHz   2.30 GHz. |        16,0 GB    |  Sistema operativo de 64 bits, procesador basado en x64. |
+
 ![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P0/pc.jpg)
 
 
