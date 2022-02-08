@@ -10,14 +10,18 @@
 
 # Sobre mí
 
-...
+Ingeniera en proceso...
 
 ## Estudios
 
 * Ingeniería en Sistemas Audiovisuales y Multimedia
-* Bachillerato de Ciencias 
+* Bachillerato de Ciencias y Tecnología
 
 ## Idiomas
+
+* Castellano nativo
+* Inglés nivel B2
+* Italiano
 
 
 # Datos técnicos
@@ -43,5 +47,3 @@
 # Licencia
 
 ![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P0/licencia.png)
-
-
