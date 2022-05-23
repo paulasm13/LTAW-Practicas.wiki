@@ -1,0 +1,34 @@
+![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P4/Wiki/P4.png)
+
+# Índice de contenidos
+* [Descripción](#Descripción)
+* [Datos técnicos](#Datos-técnicos)
+* [Mejoras](#Mejoras)
+
+# Descripción
+En esta práctica hemos implementado la funcionalidad de **Electron** a nuestra aplicación Web de Chat.
+Como resultado, obtenemos una aplicación con una _interfaz gráfica_ donde se muestra información acerca del sistema donde se está ejecutando el chat, información sobre el número de usuarios conectados y sobre los mensajes recibidos, y además, incluye la URL y el código QR que nos da acceso al chat.
+
+# Datos técnicos
+Una vez descargado el repositorio, debemos de instalar todos los módulos correspondientes para que la aplicación funcione correctamente.
+Esto podemos hacerlo mediante el comando _npm install_, o instalando cada modulo uno por uno:
+* npm i websocket
+* npm i express
+* npm i socket.io
+* npm i ip
+* npm i process
+* npm i electron
+* npm i qrcoder
+* npm i qrcoder-terminal
+* npm i electron-builder
+
+Una vez que tengamos los módulos instalamos, mediante el comando _npm start_ ponemos en funcionamiento nuestra aplicación.
+Para conectarnos al chat, y poder interactuar con la aplicación, podemos hacerlo con esta URL [http://localhost:8080/chat.html](http://localhost:8080/chat.html) o con la que nos proporciona el código QR.
+
+En el directorio **'Public'** tengo los archivos que manejan el propio chat. En el directorio principal, encontraremos dos archivos de tipo **'.json'** que se corresponden con los módulos que hemos incorporado. También encontramos dos ficheros **'index'** y un fichero de tipo **'.css'**, que se corresponden con la aplicación de Electron.
+Por último, encontramos el archivo **'chat-server.js'**, que se corresponde con el programa principal.
+
+# Mejoras
+* Reproducción de sonidos cuando se envía un mensaje, ya sea mediante entrada de teclado o de botón. Esto se hace mediante la función **audio.play()**.
+* Se ha creado un código QR que nos redirecciona a la página web del Chat. Podemos visualizarlo en el apartado de _'Dirección IP'_.
+* Se ha incluido información adicional: _arquitectura, plataforma y directorio_.
