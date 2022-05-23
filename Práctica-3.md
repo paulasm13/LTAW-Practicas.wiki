@@ -17,7 +17,7 @@ Cuando el usuario comience a enviar mensajes, éstos serán recibidos por todos 
 * **/hello**. El servidor envía un saludo al cliente.
 * **/date**. Proporciona la fecha.
 <br>
-En caso de no introducir el comando correctamente, no se dará por válido y se tendrá que volver a introducir.
+En caso de no introducir un comando incluido en **/help**, no se dará por válido y se tendrá que volver a introducir.
 
 
 # Documentación técnica
