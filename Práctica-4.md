@@ -7,7 +7,7 @@
 
 # Descripción
 En esta práctica hemos implementado la funcionalidad de **Electron** a nuestra aplicación Web de Chat.
-Como resultado, obtenemos una aplicación con una _interfaz gráfica_ donde se muestra información acerca del sistema donde se está ejecutando el chat, información sobre el número de usuarios conectados y sobre los mensajes recibidos, y además, incluye la URL y el código QR que nos da acceso al chat.
+Como resultado, obtenemos una aplicación con una _interfaz gráfica_ donde se muestra información acerca del sistema donde se está ejecutando el chat, información sobre el número de usuarios conectados y sobre los mensajes recibidos, un botón de pruebas para comprobar el funcionamiento del chat, y además, incluye la URL y el código QR que nos da acceso al chat.
 
 # Datos técnicos
 Una vez descargado el repositorio, debemos de instalar todos los módulos correspondientes para que la aplicación funcione correctamente.
