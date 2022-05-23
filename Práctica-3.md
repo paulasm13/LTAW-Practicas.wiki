@@ -24,8 +24,8 @@ En caso de no introducir un comando incluido en **/help**, no se dará por váli
 En cuanto al repositorio, he implementado el servidor en el archivo **'chat-server.js'**, y en la carpeta **Public** se encuentra todo lo correspondiente al cliente.<br>
 
 Antes de ejecutar mediante _'node chat-server.js'_ la aplicación web, debemos de instalar los módulos correspondientes para que la aplicación funcione correctamente:
-* npm i express
-* npm i socket.io
+* **npm i express**
+* **npm i socket.io**
 
 En el navegador, mediante la URL [http://localhost:8080/chat.html](http://localhost:8080/chat.html) lanzamos tantos clientes como queramos, para poder chatear entre sí.
 
