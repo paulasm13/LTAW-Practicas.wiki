@@ -22,7 +22,7 @@ En caso de no introducir un comando incluido en **/help**, no se dará por váli
 
 
 # Funcionamiento
-El módulo **nmp i colors** se utiliza para proporcionar colores a las fuentes del terminal, y así poder distinguir los distintos momentos propios del desarrollo de la aplicación.
+El módulo **nmp i colors** se utiliza para proporcionar colores a las fuentes del terminal, y así poder distinguir los distintos momentos propios del desarrollo de la aplicación.<br>
 ![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P3/Wiki/terminal.png)
 
 
