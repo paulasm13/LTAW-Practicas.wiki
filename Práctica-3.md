@@ -22,11 +22,14 @@ En caso de no introducir un comando incluido en **/help**, no se dará por váli
 
 
 # Funcionamiento
+Inicialmente un usuario se conecta al chat, y posteriormente lo hace el usuario **'jqLpVK1vPrAEBUxsAAAD'**, por lo que se notifica su entrada mediante un mensaje al resto de usuarios.<br>
+Después, empiezan a intercambiar mensajes, hasta que finalmente el usuario **'jqLpVK1vPrAEBUxsAAAD'** abandona el chat, y se vuelve a notificar la salida del chat utilizando el nick del usuario correspondiente.
 
+![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P3/Wiki/P3_2.2.png)
 
+En esta imagen, se puede visualizar la comprobación de los comandos, según lo que se indica en el [manual de usuario](#Manual-de-usuario)
 
-
-
+![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P3/Wiki/P3_3.png)
 
 
 # Documentación técnica
