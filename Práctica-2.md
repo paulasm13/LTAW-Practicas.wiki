@@ -21,8 +21,15 @@ Cada producto tiene su propia página donde aparece toda su información, y mant
 * **Usuarios / Login**
 
 En la tienda debe de haber dos usuarios previamente registrados: **root** y **user1**. La primera vez que te conectes a la tienda te mostrará su página principal, y podrás navegar por ella, pero no podrás realizar ningún pedido sin registrarte.<br>
-Para registrarte, deberás de hacer click en la opción _Iniciar sesión_. En caso de que tu nombre de usuario ya este registrado, iniciarás sesión. En caso contrario???<br>
-Una vez que hayas iniciado sesión, la sesión se mantendrá iniciada debido a que tu _login_ se ha guardado en las **Cookies**.
+Para iniciar sesión, deberás de hacer click en la opción _Iniciar sesión_. En caso de que tu nombre de usuario ya esté registrado, iniciarás sesión. En caso contrario, te redirige a la página principal para que se repita el proceso.
+Una vez que hayas iniciado sesión, la sesión se mantendrá iniciada debido a que tu _usuario_ se ha guardado en las **Cookies**.
+
+![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P2/Wiki/registrado.png)
+
+![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P2/Wiki/cookie.png)
+
+
+
 
 * **Procesamiento de la compra (incompleto)**
 
