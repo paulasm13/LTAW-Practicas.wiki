@@ -21,15 +21,12 @@ Cada producto tiene su propia página donde aparece toda su información, y mant
 * **Usuarios / Login**
 
 En la tienda debe de haber dos usuarios previamente registrados: **root** y **user1**. La primera vez que te conectes a la tienda te mostrará su página principal, y podrás navegar por ella, pero no podrás realizar ningún pedido sin registrarte.<br>
-Para iniciar sesión, deberás de hacer click en la opción _Iniciar sesión_. En caso de que tu nombre de usuario ya esté registrado, iniciarás sesión y se mantendrá tu usuario en la página principal. En caso contrario, te redirige a la página principal para que se repita el proceso.
-Una vez que hayas iniciado sesión, la sesión se mantendrá iniciada debido a que tu _usuario_ se ha guardado en las **Cookies**.
+Para iniciar sesión, deberás de hacer click en la opción _Iniciar sesión_. En caso de que tu nombre de usuario ya esté registrado, iniciarás sesión. En caso contrario, te redirige a la página principal para que se repita el proceso.<br>
+Una vez que hayas iniciado sesión, la sesión se mantendrá iniciada debido a que tu _usuario_ se ha guardado en las **Cookies**, y tu nombre de usuario aparecerá siempre en la página html en vez de el mensaje de _'Iniciar sesión'_.
 
 ![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P2/Wiki/registrado.png)
 
 ![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P2/Wiki/cookie.png)
-
-
-
 
 * **Procesamiento de la compra (incompleto)**
 
@@ -41,18 +38,15 @@ La página principal debe de ofrecer la opción de buscar un producto mediante u
 Esto se implementa con lo que conocemos como **peticiones AJAX**.
 
 
-
-
-
 ## Front- End
 La tienda tiene una página principal, donde se muestran los 6 productos disponibles, un producto correspondiente a cada sección. <br>
 Al igual que en la práctica 1, en esta práctica he utilizado la libreria **'Bootstrap'** para diseñar los contenedores.
 
 
 # Documentación técnica
-JSON...........
+* **tienda.json.** En este archivo se encuentra la base de datos, donde podemos ver que usuarios están registrados, todos los productos de la tienda con sus características, y los pedidos realizados.
+* **tienda.js.** En este archivo se encuentra el programa principal de **JavaScript**, se corresponde con el servidor.
+* **.....html.** Todos los archivos con la extensión _'.html'_ se corresponden con páginas estáticas. Pueden ser las que se corresponden con cada producto, la principal, la de error, o las páginas en respuesta al formulario para iniciar sesión.
 
+También tenemos el estilo marcado por _'style.css'_, siguiendo el mismo formato que en la práctica anterior. Todas las imágenes utilizadas se han organizado en el directorio **Fotos**.
 
-# Mejoras
-* Reproducción de sonidos cuando se envía un mensaje, ya sea mediante entrada de teclado o de botón. Esto se hace mediante la función **audio.play()**.
-* Se identifica a cada usuario con un _nickname_ aleatorio. Esto lo implemento para informar de la entrada o salida del chat de cada usuario, entre otras cosas.
