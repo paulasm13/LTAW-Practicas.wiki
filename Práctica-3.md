@@ -27,7 +27,7 @@ Después, empiezan a intercambiar mensajes, hasta que finalmente el usuario **'j
 
 ![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P3/Wiki/P3_2.2.png)
 
-En esta imagen, se puede visualizar la comprobación de los comandos, según lo que se indica en el [manual de usuario](#Manual-de-usuario)
+En esta imagen, se puede visualizar la comprobación de los comandos, según lo que se indica en el [manual de usuario](#Manual-de-usuario).
 
 ![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P3/Wiki/P3_3.png)
 
