@@ -22,8 +22,9 @@ En caso de no introducir un comando incluido en **/help**, no se dará por váli
 
 
 # Funcionamiento
-El módulo **nmp i colors** se utiliza para proporcionar colores a las fuentes del terminal, y así poder distinguir los distintos momentos propios del desarrollo de la aplicación.<br>
-![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P3/Wiki/terminal.png)
+
+
+
 
 
 
@@ -36,6 +37,9 @@ Antes de ejecutar mediante _'node chat-server.js'_ la aplicación web, debemos d
 * **npm i socket.io**
 * **npm i colors**
 
+El módulo **npm i colors** se utiliza para proporcionar colores a la fuente del terminal, y así poder distinguir los distintos momentos propios del desarrollo de la aplicación.
+
+![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P3/Wiki/terminal.png)
 
 En el navegador, mediante la URL [http://localhost:8080/chat.html](http://localhost:8080/chat.html) lanzamos tantos clientes como queramos, para poder chatear entre sí.
 
