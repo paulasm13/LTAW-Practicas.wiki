@@ -1,8 +1,9 @@
-![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P3/Wiki/P3.png)
+![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P3/Wiki/P3_1.png)
 
 
 # Índice de contenidos
 * [Manual de usuario](#Manual-de-usuario)
+* [Funcionamiento](#Funcionamiento)
 * [Documentación técnica](#Documentación-técnica)
 * [Mejoras](#Mejoras)
 
@@ -20,12 +21,21 @@ Cuando el usuario comience a enviar mensajes, éstos serán recibidos por todos 
 En caso de no introducir un comando incluido en **/help**, no se dará por válido y se tendrá que volver a introducir.
 
 
+# Funcionamiento
+El módulo **nmp i colors** se utiliza para proporcionar colores a las fuentes del terminal, y así poder distinguir los distintos momentos propios del desarrollo de la aplicación.
+![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P3/Wiki/terminal.png)
+
+
+
+
 # Documentación técnica
 En cuanto al repositorio, he implementado el servidor en el archivo **'chat-server.js'**, y en la carpeta **Public** se encuentra todo lo correspondiente al cliente.<br>
 
 Antes de ejecutar mediante _'node chat-server.js'_ la aplicación web, debemos de instalar los módulos correspondientes para que la aplicación funcione correctamente:
 * **npm i express**
 * **npm i socket.io**
+* **npm i colors**
+
 
 En el navegador, mediante la URL [http://localhost:8080/chat.html](http://localhost:8080/chat.html) lanzamos tantos clientes como queramos, para poder chatear entre sí.
 
