@@ -15,7 +15,7 @@ Por último, abrimos un terminal en la carpeta donde hemos descargado el reposit
 
 # Funcionamiento
 Esta práctica consiste en implementar la tienda on-line que hemos creado en la práctica 1, es decir, vamos a perfeccionarla. <br>
-Cada producto tiene su propia página donde aparece toda su información, y mantiene el menú de la página principal.
+Cada producto tiene su propia página donde aparece toda su información, y mantiene el menú de la página principal. La información de los productos, se extrae de la base de datos _(JSON)_ y se visualiza en una página estática _(.html)_.
 
 ## Back-End
 * **Usuarios / Login**
