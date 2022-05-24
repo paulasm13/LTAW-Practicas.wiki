@@ -1,4 +1,4 @@
-Enlace página principal...
+[Página principal](https://github.com/paulasm13/LTAW-Practicas/wiki)
 
 # Documentación
 
