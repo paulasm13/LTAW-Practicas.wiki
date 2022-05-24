@@ -1,1 +1,51 @@
-![fondo](https://user-images.githubusercontent.com/79287055/169931147-df369b4f-24d1-4387-9aab-c81a727dc48f.jpg)
+![](https://github.com/paulasm13/LTAW-Practicas/blob/main/P2/Wiki/main.png)
+
+
+# Índice de contenidos
+* [Manual de usuario](#Manual-de-usuario)
+* [Funcionamiento](#Funcionamiento)
+* [Documentación técnica](#Documentación-técnica)
+* [Mejoras](#Mejoras)
+
+
+# Manual de usuario
+Lo primero que tenemos que hacer, es revisar que tenemos **Node** instalado en nuestro dispositivo. Tras esto, nos descargamos todos los archivos de nuestro [repositorio](https://github.com/paulasm13/LTAW-Practicas/tree/main/P2).<br>
+Por último, abrimos un terminal en la carpeta donde hemos descargado el repositorio y ejecutamos el comando _node tienda.js_. Para conectarnos al servidor, utilizamos la URL [http://localhost:9000/](http://localhost:9000/) y ya podemos utilizar nuestra tienda.
+
+
+# Funcionamiento
+Esta práctica consiste en implementar la tienda on-line que hemos creado en la práctica 1, es decir, vamos a perfeccionarla. <br>
+Cada producto tiene su propia página donde aparece toda su información, y mantiene el menú de la página principal.
+
+## Back-End
+* **Usuarios / Login**
+
+En la tienda debe de haber dos usuarios previamente registrados: **root** y **user1**. La primera vez que te conectes a la tienda te mostrará su página principal, y podrás navegar por ella, pero no podrás realizar ningún pedido sin registrarte.<br>
+Para registrarte, deberás de hacer click en la opción _Iniciar sesión_. En caso de que tu nombre de usuario ya este registrado, iniciarás sesión. En caso contrario???<br>
+Una vez que hayas iniciado sesión, la sesión se mantendrá iniciada debido a que tu _login_ se ha guardado en las **Cookies**.
+
+* **Procesamiento de la compra (incompleto)**
+
+Se implementará un carrito de la compra donde se irán añadiendo los productos. Una vez que el usuario haya llenado el carrito, podrá hacer click en una opción para **finalizar la compra**. En este momento, la tienda te pedirá los **datos** necesarios para realizar la compra, y una vez introducidos, la tienda confirmará el pedido y se almacenará en una **base de datos**.
+
+* **Búsqueda con autocompletado (incompleto)**
+
+La página principal debe de ofrecer la opción de buscar un producto mediante una **caja de búsqueda**. Al escribir 3 o más caracteres, aparecerá un **menú desplegable** con las posibles opciones.<br>
+Esto se implementa con lo que conocemos como **peticiones AJAX**.
+
+
+
+
+
+## Front- End
+La tienda tiene una página principal, donde se muestran los 6 productos disponibles, un producto correspondiente a cada sección. <br>
+Al igual que en la práctica 1, en esta práctica he utilizado la libreria **'Bootstrap'** para diseñar los contenedores.
+
+
+# Documentación técnica
+JSON...........
+
+
+# Mejoras
+* Reproducción de sonidos cuando se envía un mensaje, ya sea mediante entrada de teclado o de botón. Esto se hace mediante la función **audio.play()**.
+* Se identifica a cada usuario con un _nickname_ aleatorio. Esto lo implemento para informar de la entrada o salida del chat de cada usuario, entre otras cosas.
